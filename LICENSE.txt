@@ -1,0 +1,46 @@
+Software License, Terms of Use and Disclaimer
+Copyright © 2026 Electric Owl Works LLC. All rights reserved.
+
+1. Acceptance of Terms
+By downloading, installing or using this software after being presented with these terms, the user acknowledges acceptance of this Software License, Terms of Use and Disclaimer. Users who do not agree to these terms must not download, install or use the software.
+
+2. Free Software License
+eowLABS software is provided free of charge for personal, educational, professional and commercial use. No licensing fees or royalties are required for its authorized use.
+
+3. Intellectual Property
+Electric Owl Works LLC reserves all intellectual property rights it holds in the software, source code, documentation, graphics and branding. Permission to use the software does not constitute a transfer of ownership.
+
+Except as permitted by applicable law, modification, redistribution, resale or incorporation of the software into another distributed software product requires prior written permission from Electric Owl Works LLC.
+
+4. Use at Your Own Risk
+The user assumes responsibility for the installation, operation and use of the software. Use of the software is entirely at the user's own risk.
+
+Users are responsible for maintaining appropriate backups of their projects, audio files, presets, settings and other data before using the software.
+
+5. Disclaimer of Warranties
+The software and accompanying documentation are supplied AS IS and AS AVAILABLE. To the fullest extent permitted by applicable law, Electric Owl Works LLC disclaims all express, implied and statutory warranties, including merchantability, suitability for a particular purpose, accuracy, reliability, compatibility and noninfringement.
+
+No guarantee is made that the software will operate without errors, interruptions or unintended behavior.
+
+6. Limitation and Release of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE USER AGREES TO RELEASE ELECTRIC OWL WORKS LLC, EOWLABS, CHARLES H. ROOT, III, AND THEIR RESPECTIVE DEVELOPERS, CONTRIBUTORS AND REPRESENTATIVES FROM CLAIMS, LOSSES AND DAMAGES ARISING FROM THE INSTALLATION, USE, MISUSE OR INABILITY TO USE THE SOFTWARE, INCLUDING CLAIMS ARISING FROM ORDINARY NEGLIGENCE WHERE SUCH RELEASE IS LAWFUL.
+
+This includes direct, indirect, incidental, consequential, special and punitive damages, loss or corruption of data, loss of revenue or profits, business interruption, project damage and equipment damage, regardless of the legal basis of the claim.
+
+Nothing in these terms excludes or limits liability that cannot lawfully be excluded or limited.
+
+7. Compatibility and Third-Party Software
+eowLABS software is independently developed and is not affiliated with, sponsored by or endorsed by Cockos Incorporated. REAPER and any required third-party extensions remain subject to their respective licenses and terms of use.
+
+8. Updates and Technical Support
+Electric Owl Works LLC is under no obligation to provide technical support, maintenance, updates, bug fixes or continued compatibility with future versions of REAPER or other software.
+
+9. Governing Law and Severability
+These terms shall be governed by the applicable laws of the State of New York and the United States, subject to any mandatory legal protections applicable to the user.
+
+If any provision is determined to be unenforceable, the remaining provisions shall remain in effect to the extent permitted by law.
+
+Electric Owl Works LLC
+South Wales, New York, USA
+electricowlworks.com
+labs@electricowlworks.com
