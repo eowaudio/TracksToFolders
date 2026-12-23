@@ -195,6 +195,6 @@ If you find these tools useful and would like to support
 their continued development, voluntary contributions
 are greatly appreciated.
 
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/YOUR_USERNAME)
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/eowaudio)
 
 Copyright © 2026 Electric Owl Works LLC. All rights reserved.
