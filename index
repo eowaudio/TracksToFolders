@@ -1,1 +1,22 @@
-eowLabs
+
+<?xml version="1.0" encoding="utf-8"?>
+<index version="1" name="eowLABS">
+  <category name="Track Management">
+    <reapack name="TracksToFolders_eowLabs.lua"
+             type="script"
+             desc="Tracks to Folders (eowLABS)">
+      <metadata>
+        <link rel="website">https://electricowlworks.com</link>
+      </metadata>
+      <version name="1.0.1"
+               author="eowLABS"
+               time="2026-12-26T00:00:00Z">
+        <changelog><![CDATA[
+          Initial ReaPack release.
+          Includes first-launch license acceptance.
+        ]]></changelog>
+        <source main="main">https://raw.githubusercontent.com/YOUR_USERNAME/TracksToFolders/main/TracksToFolders_eowLabs_v1.0.1.lua</source>
+      </version>
+    </reapack>
+  </category>
+</index>
