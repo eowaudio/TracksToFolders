@@ -1,5 +1,7 @@
-# TracksToFolders
+TracksToFolders
+
 A REAPER DAW LUA script that moves imported media files into project folders based on filename.  Includes accessibility options for font size and color.  May be docked or run in a floating window. 
+
 TRACKS TO FOLDERS (eowLABS)
 ========================================================================
 Version:       v1.0.1
@@ -186,5 +188,15 @@ Electric Owl Works LLC
 South Wales, New York, USA
 https://electricowlworks.com
 labs@electricowlworks.com
+
+## Support eowLABS Development
+
+eowLABS tools are provided free of charge.
+
+If you find these tools useful and would like to support
+their continued development, voluntary contributions
+are greatly appreciated.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/YOUR_USERNAME)
 
 Copyright © 2026 Electric Owl Works LLC. All rights reserved.
